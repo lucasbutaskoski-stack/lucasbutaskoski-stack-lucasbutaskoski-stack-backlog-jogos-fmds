@@ -44,17 +44,9 @@
           <v-list lines="two" bg-color="transparent">
             <v-list-item
               prepend-icon="mdi-account-circle"
-              title="Nome do Aluno 1"
-              subtitle="Matrícula: 000000001"
+              title="Lucas Butaskoski"
+              subtitle="Matrícula: 20230046410"
             ></v-list-item>
-            <!-- Se for dupla, descomenta abaixo e preenche -->
-            <!--
-            <v-list-item
-              prepend-icon="mdi-account-circle"
-              title="Nome do Aluno 2"
-              subtitle="Matrícula: 000000002"
-            ></v-list-item>
-            -->
           </v-list>
         </div>
 

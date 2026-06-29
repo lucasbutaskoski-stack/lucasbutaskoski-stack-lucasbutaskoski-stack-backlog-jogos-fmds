@@ -1,0 +1,17 @@
+{
+  "name": "backlog-jogos-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Backend que valida o token de autenticacao do Google no servidor, usando o Firebase Admin SDK.",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "firebase-admin": "^12.3.1"
+  }
+}

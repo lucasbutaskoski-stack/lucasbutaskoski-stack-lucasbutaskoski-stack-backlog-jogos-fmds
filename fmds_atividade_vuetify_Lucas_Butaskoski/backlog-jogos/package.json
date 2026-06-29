@@ -1,0 +1,24 @@
+{
+  "name": "backlog-jogos",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mdi/font": "^7.4.47",
+    "firebase": "^10.12.0",
+    "pinia": "^2.1.7",
+    "roboto-fontface": "*",
+    "vue": "^3.4.27",
+    "vue-router": "^4.3.3",
+    "vuetify": "^3.6.14"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.4.0",
+    "vite-plugin-vuetify": "^2.0.3"
+  }
+}
